@@ -175,4 +175,18 @@ for num in get_numbers():
     print(num)
 
 ```
->>>>>>> 5670e437611dc791da59e5a2556001590a1efa88
+
+###6.Palindrome Check
+def is_palindrome(word):
+    # Step 1: Convert to lowercase so "Madam" still counts as a palindrome
+    clean_word = word.lower()
+    
+    # Step 2: Reverse the string using slicing [::-1]
+    reversed_word = clean_word[::-1]
+    
+    # Step 3: Check if original matches reversed
+    return clean_word == reversed_word
+
+# Test the code
+print(is_palindrome("madam"))   # Output: True
+print(is_palindrome("python"))  # Output: False
