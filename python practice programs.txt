@@ -190,3 +190,24 @@ def is_palindrome(word):
 # Test the code
 print(is_palindrome("madam"))   # Output: True
 print(is_palindrome("python"))  # Output: False
+
+----two pointer method
+def is_palindrome_two_pointer(word):
+    word = word.lower()
+    left = 0
+    right = len(word) - 1
+    
+    while left < right:
+        # If front and back letters don't match, it's not a palindrome
+        if word[left] != word[right]:
+            return False
+        
+        # Move both pointers inward
+        left += 1
+        right -= 1
+        
+    return True
+
+# Test the code
+print(is_palindrome_two_pointer("Level"))   # Output: True
+print(is_palindrome_two_pointer("hello"))   # Output: False
