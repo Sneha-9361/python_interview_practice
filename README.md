@@ -9,4 +9,3 @@ This repository contains my daily Python practice programs, logic building, and 
 - Lambda Functions
 - Yield Keyword and Generators
 
-
